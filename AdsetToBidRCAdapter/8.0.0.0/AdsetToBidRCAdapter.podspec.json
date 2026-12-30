@@ -29,7 +29,7 @@
   ],
   "swift_versions": "5.0",
   "dependencies": {
-    "Adset": [
+    "AdSet": [
       ">= 8.0.0.0"
     ],
     "ToBid-iOS-RC": [
