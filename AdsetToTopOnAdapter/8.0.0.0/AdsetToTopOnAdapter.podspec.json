@@ -28,7 +28,7 @@
   ],
   "swift_versions": "5.0",
   "dependencies": {
-    "AdSet": [
+    "Adset": [
       ">= 8.0.0.0"
     ],
     "TPNiOS": [

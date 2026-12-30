@@ -24,7 +24,7 @@
   ],
   "libraries": "c++",
   "dependencies": {
-    "AdSet": [
+    "Adset": [
       "= 8.0.0.0"
     ],
     "AdSetQDLAdSDK": [

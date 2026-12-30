@@ -6,7 +6,7 @@ platform :ios, '13.0'
 use_frameworks! :linkage => :static
 
 target 'YourApp' do
-  pod 'AdSet', '>= 8.0.0.0'
+  pod 'Adset', '>= 8.0.0.0'
 end
 ```
 
